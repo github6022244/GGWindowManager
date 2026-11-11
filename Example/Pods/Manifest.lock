@@ -1,5 +1,5 @@
 PODS:
-  - GGWindowManager (0.1.1)
+  - GGWindowManager (0.1.2)
   - SVProgressHUD (2.3.1):
     - SVProgressHUD/Core (= 2.3.1)
   - SVProgressHUD/Core (2.3.1)
@@ -17,7 +17,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGWindowManager: 8ac51a5fd7e30605ac7a2550eb3362bc9565f969
+  GGWindowManager: 7f2aaca2b34259c62520bc1ac4292b7281c7c1b9
   SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
 
 PODFILE CHECKSUM: 27fd4b955c9fa6d1d1c73de36a218b25b15932a8
