@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'GGWindowManager'
-  s.version          = '0.1.3'
+  s.version          = '0.1.4'
   s.summary          = 'iOS Window 处理器'
 
 # This description is used to generate tags and improve search results.
@@ -31,6 +31,7 @@ iOS Window 处理器
   s.ios.deployment_target = '15.0'
 
   s.source_files = 'GGWindowManager/Classes/**/*'
+  s.frameworks = 'UIKit'
   
   # s.resource_bundles = {
   #   'GGWindowManager' => ['GGWindowManager/Assets/*.png']
