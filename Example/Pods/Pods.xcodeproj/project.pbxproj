@@ -7,87 +7,93 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		18D9450A3C64454B27B8504389791157 /* GGWindowDefine.m in Sources */ = {isa = PBXBuildFile; fileRef = 4D842C297DA8DAB7A9707D8FF75FA887 /* GGWindowDefine.m */; };
-		2D37DB176A878DB60EAE634E4BD9485B /* GGWindowManager-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 7EB7FCD6E8495B10CA214A16662DE319 /* GGWindowManager-dummy.m */; };
-		410A459184F3CCE8C76217B0AD4018DD /* GGWindowLogHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = 1DB09A985221D8BAC344F9F5AC39A319 /* GGWindowLogHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		534AA72DABE1D9FE561ADBCBDBF47022 /* GGWindowManager-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = ED511BDC74D28328A53D83B5E63BF09F /* GGWindowManager-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		77458805A4FA5D2BCCCDCD88C4CFE8E0 /* UIWindow+GG.h in Headers */ = {isa = PBXBuildFile; fileRef = F7659A63381D0077EF51FEF8B7218175 /* UIWindow+GG.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		78A00D74F02FC66076BC0BAE2659E99A /* UIScene+GG.h in Headers */ = {isa = PBXBuildFile; fileRef = 27A06666124D9B3F83FE46A6AF28A5C8 /* UIScene+GG.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		7DC863F85E6810E09FF1EFDD34286637 /* GGWindowDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = C7E3B99FDBE613B33C4B87ABECB2F5C1 /* GGWindowDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		00CD0582C3AFC5C79BFDD058383F7893 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
+		07FD00895627ED625031109C904F96B4 /* GGWindowManager-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 00CBA726E7E9A035E1C3555DF5B4617D /* GGWindowManager-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		203206D6EFE753FC4FDC416D1D4FB3C7 /* UIScene+GG.m in Sources */ = {isa = PBXBuildFile; fileRef = 200CAE46A892FA63F0B201BE00273F7A /* UIScene+GG.m */; };
+		231D84CFFE35C311E37C0713096C552F /* GGWindowManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BA0700ED6B9BFD13745254F035A426E2 /* GGWindowManager.m */; };
+		269BA40786C4E4271971D4CA3FA42963 /* GGWindowDefine.m in Sources */ = {isa = PBXBuildFile; fileRef = E7873211813A03DB5C9A12220EC46C4C /* GGWindowDefine.m */; };
+		32A869D8AA11ADEC8B406131A60F3FDF /* GGWindowDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = B3FAC38B4D9B9927205B03D830983CED /* GGWindowDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3F5DD9F1EC5BEFFD4F4B8CD93C1761CE /* GGWindowStub.m in Sources */ = {isa = PBXBuildFile; fileRef = 2336C779692E1120C3A0C0F1F78D0953 /* GGWindowStub.m */; };
+		4E3518A20B7C1929D7A2222D6B6360E7 /* GGWindowLogHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = 59D198FE37FE0CDF680BE477F35188F6 /* GGWindowLogHelper.m */; };
+		62D413B84CDFF3CBFA3506529B1272B0 /* GGWindowStub.h in Headers */ = {isa = PBXBuildFile; fileRef = 1DDA2344500CD50101595DFD62E27580 /* GGWindowStub.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		63FBD7D97EA0836392AD8B63ECB14FE6 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */; };
+		7D96F4B135B01C17F287328C6618BE98 /* GGWindowManager-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A7F208AEE108F1F067049160821ADC2 /* GGWindowManager-dummy.m */; };
+		8B0AC71B6B54269BB2F75BDD154101D3 /* GGWindowLogHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = 94F1FD305A4E99138B07529D64DDE705 /* GGWindowLogHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		8E57551755B3A1BD66E1C23251463DCD /* Pods-GGWindowManager_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BAD9F74A036A56311D6CC9E39546B025 /* Pods-GGWindowManager_Tests-dummy.m */; };
-		939492B583645BAC77D06119F4FA6279 /* GGWindowManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FA025BFEA0536583975901C9A06D605 /* GGWindowManager.m */; };
-		97F9C5370980E3C72ECF51218C99AA42 /* GGWindowManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 1AC551D7771D7AF186ABE8B8F6BD516D /* GGWindowManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		9FB4785E87937ADF7890429E4B6C35C3 /* Pods-GGWindowManager_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3797259A3975DDF657962B98BAE6843C /* Pods-GGWindowManager_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		A2F42257636162CD88CA1F454992A5B8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
-		BDD84EA6377987BB8CD0CEB4B084F8BA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
+		A2F42257636162CD88CA1F454992A5B8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
+		BA9B949632645D1C283624543DD6FD42 /* GGWindowManager.h in Headers */ = {isa = PBXBuildFile; fileRef = C7377ACAEB022275F2BFBDB99BC3F1F9 /* GGWindowManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BDD84EA6377987BB8CD0CEB4B084F8BA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
 		C73064DBDAA0C14DCF622924DC052527 /* Pods-GGWindowManager_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 14EE624AFBA5AC2A28F295778F62D547 /* Pods-GGWindowManager_Example-dummy.m */; };
-		CDCD485A6504DFC51F5A79B10F7E2386 /* GGWindowLogHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = FF9F7B4185C875E40CF87E94BB377F44 /* GGWindowLogHelper.m */; };
+		CE4A8BDF3C4F3246AAEEA01C4D4A5988 /* UIWindow+GG.m in Sources */ = {isa = PBXBuildFile; fileRef = B979CCB851CF11C577088D8AD97D92F0 /* UIWindow+GG.m */; };
+		D2B6B54A3EFBE6A11781DEFDB6EE3F52 /* UIScene+GG.h in Headers */ = {isa = PBXBuildFile; fileRef = A423C3448F193D0B191228D8CF103E92 /* UIScene+GG.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		DD67121E601B488AB73C9D39B019CD72 /* Pods-GGWindowManager_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B4B63937583CB13EC0CF8B718E9FB01C /* Pods-GGWindowManager_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		F190EFED4F4CB48D73A2B967ED16FBBC /* UIWindow+GG.m in Sources */ = {isa = PBXBuildFile; fileRef = F17BC00B6BAF4FAA9C8A2B474D744A3A /* UIWindow+GG.m */; };
-		F1C563FC00CEAA35DBAC9EB56DCEB761 /* UIScene+GG.m in Sources */ = {isa = PBXBuildFile; fileRef = FF40EC19C2652FA01CFC1035CB569E65 /* UIScene+GG.m */; };
-		F80C3B70E3FCC2C0843CA31548BA6A1B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
+		EF45C00DECCD943FDC521BB66CCD6751 /* UIWindow+GG.h in Headers */ = {isa = PBXBuildFile; fileRef = DC41D78C7E8B8B8518FB2CB6E3BD7F5E /* UIWindow+GG.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		329FDC9E3B9871AFE2D5F225ED709014 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B828C013203FB3A9917C0C6CEA20E2BD;
-			remoteInfo = "Pods-GGWindowManager_Example";
-		};
-		EA3D0E7F88092836910E91C65D96D59E /* PBXContainerItemProxy */ = {
+		3E040A67DD25B9B0039F2F2C699A6C4D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 1B7E5D0A227A1231F89942D1156855A7;
 			remoteInfo = GGWindowManager;
 		};
+		A078566674817ED6A0708BB166ECF32F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B828C013203FB3A9917C0C6CEA20E2BD;
+			remoteInfo = "Pods-GGWindowManager_Example";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		006D4755AD154FD7DD5BBD7AD313E661 /* GGWindowManager.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGWindowManager.debug.xcconfig; sourceTree = "<group>"; };
+		00CBA726E7E9A035E1C3555DF5B4617D /* GGWindowManager-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGWindowManager-umbrella.h"; sourceTree = "<group>"; };
 		082DB6ABFE19939D6C6BF8DB1C1F7843 /* Pods-GGWindowManager_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWindowManager_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		0A7F208AEE108F1F067049160821ADC2 /* GGWindowManager-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GGWindowManager-dummy.m"; sourceTree = "<group>"; };
 		14EE624AFBA5AC2A28F295778F62D547 /* Pods-GGWindowManager_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGWindowManager_Example-dummy.m"; sourceTree = "<group>"; };
 		14FADE197B233FFD4B0209E325D65D86 /* Pods-GGWindowManager_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWindowManager_Example.release.xcconfig"; sourceTree = "<group>"; };
+		17DEA4AD3F47C0C6EE1E289CDCAC1B73 /* GGWindowManager.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GGWindowManager.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		1A332A3B7E7584CB104BC5B3876B329B /* Pods-GGWindowManager_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWindowManager_Tests-Info.plist"; sourceTree = "<group>"; };
-		1AC551D7771D7AF186ABE8B8F6BD516D /* GGWindowManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowManager.h; path = GGWindowManager/Classes/GGWindowManager.h; sourceTree = "<group>"; };
-		1DB09A985221D8BAC344F9F5AC39A319 /* GGWindowLogHelper.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowLogHelper.h; path = GGWindowManager/Classes/GGWindowLogHelper.h; sourceTree = "<group>"; };
-		27A06666124D9B3F83FE46A6AF28A5C8 /* UIScene+GG.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIScene+GG.h"; path = "GGWindowManager/Classes/UIScene+GG.h"; sourceTree = "<group>"; };
-		2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		2FA025BFEA0536583975901C9A06D605 /* GGWindowManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowManager.m; path = GGWindowManager/Classes/GGWindowManager.m; sourceTree = "<group>"; };
-		30C9B4E62B6F9D43AC87F169DA1597EE /* GGWindowManager.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GGWindowManager.modulemap; sourceTree = "<group>"; };
-		31A03B3AEAFA1CE24874866DB630A858 /* GGWindowManager.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGWindowManager.release.xcconfig; sourceTree = "<group>"; };
-		358E693BDEA081551798E93AF3183647 /* GGWindowManager-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGWindowManager-Info.plist"; sourceTree = "<group>"; };
+		1DDA2344500CD50101595DFD62E27580 /* GGWindowStub.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowStub.h; path = GGWindowManager/Classes/GGWindowStub.h; sourceTree = "<group>"; };
+		200CAE46A892FA63F0B201BE00273F7A /* UIScene+GG.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIScene+GG.m"; path = "GGWindowManager/Classes/UIScene+GG.m"; sourceTree = "<group>"; };
+		2336C779692E1120C3A0C0F1F78D0953 /* GGWindowStub.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowStub.m; path = GGWindowManager/Classes/GGWindowStub.m; sourceTree = "<group>"; };
 		3797259A3975DDF657962B98BAE6843C /* Pods-GGWindowManager_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GGWindowManager_Tests-umbrella.h"; sourceTree = "<group>"; };
 		4CEBFA248DC287DF8F43A0AD97035551 /* Pods-GGWindowManager_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GGWindowManager_Tests"; path = Pods_GGWindowManager_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		4D842C297DA8DAB7A9707D8FF75FA887 /* GGWindowDefine.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowDefine.m; path = GGWindowManager/Classes/GGWindowDefine.m; sourceTree = "<group>"; };
 		52C84D05635DC42A0EBBE70C0F43CBA8 /* Pods-GGWindowManager_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWindowManager_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		59AB6801110B0EEB461E2BA0C3E058C4 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		59D198FE37FE0CDF680BE477F35188F6 /* GGWindowLogHelper.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowLogHelper.m; path = GGWindowManager/Classes/GGWindowLogHelper.m; sourceTree = "<group>"; };
 		5A6BFB432CF8C5E07F8CD68131184595 /* Pods-GGWindowManager_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWindowManager_Example-Info.plist"; sourceTree = "<group>"; };
+		5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		6ECA85DB199609BC47DDBA69F4C35EFC /* Pods-GGWindowManager_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGWindowManager_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
-		7E15A7471E0BB9830ACF47722ECB6250 /* GGWindowManager.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGWindowManager.debug.xcconfig; sourceTree = "<group>"; };
-		7EB7FCD6E8495B10CA214A16662DE319 /* GGWindowManager-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GGWindowManager-dummy.m"; sourceTree = "<group>"; };
+		81B990009250F58D742B23CCD8B84A6F /* GGWindowManager.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GGWindowManager.modulemap; sourceTree = "<group>"; };
+		94F1FD305A4E99138B07529D64DDE705 /* GGWindowLogHelper.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowLogHelper.h; path = GGWindowManager/Classes/GGWindowLogHelper.h; sourceTree = "<group>"; };
 		95B20B430D9F40767EBEC061687CDFC8 /* GGWindowManager */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GGWindowManager; path = GGWindowManager.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		95B6DB6BAB9B9076767937D2D9FA9F5A /* GGWindowManager-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGWindowManager-Info.plist"; sourceTree = "<group>"; };
 		9A8D6199BF631A30BD1C05A2719A3B06 /* Pods-GGWindowManager_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGWindowManager_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A423C3448F193D0B191228D8CF103E92 /* UIScene+GG.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIScene+GG.h"; path = "GGWindowManager/Classes/UIScene+GG.h"; sourceTree = "<group>"; };
 		AABE46131AFF414CB080D1B9A8814632 /* Pods-GGWindowManager_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GGWindowManager_Example-frameworks.sh"; sourceTree = "<group>"; };
+		AB5DC903F7C553E2BF815A566BFEB741 /* GGWindowManager.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGWindowManager.release.xcconfig; sourceTree = "<group>"; };
 		B220087F550407DB77BC1BE1AB3E6402 /* Pods-GGWindowManager_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GGWindowManager_Example.modulemap"; sourceTree = "<group>"; };
+		B3FAC38B4D9B9927205B03D830983CED /* GGWindowDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowDefine.h; path = GGWindowManager/Classes/GGWindowDefine.h; sourceTree = "<group>"; };
 		B4B63937583CB13EC0CF8B718E9FB01C /* Pods-GGWindowManager_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GGWindowManager_Example-umbrella.h"; sourceTree = "<group>"; };
 		B9179517F4A3BAB07EC1A38B291D7C7A /* Pods-GGWindowManager_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWindowManager_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		B979CCB851CF11C577088D8AD97D92F0 /* UIWindow+GG.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIWindow+GG.m"; path = "GGWindowManager/Classes/UIWindow+GG.m"; sourceTree = "<group>"; };
+		BA0700ED6B9BFD13745254F035A426E2 /* GGWindowManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowManager.m; path = GGWindowManager/Classes/GGWindowManager.m; sourceTree = "<group>"; };
 		BAD9F74A036A56311D6CC9E39546B025 /* Pods-GGWindowManager_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGWindowManager_Tests-dummy.m"; sourceTree = "<group>"; };
-		BEC710D6630D941E5393F1E82E96EF94 /* GGWindowManager-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGWindowManager-prefix.pch"; sourceTree = "<group>"; };
 		C075DDAD4626B1648C2628753AFECC96 /* Pods-GGWindowManager_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWindowManager_Tests.debug.xcconfig"; sourceTree = "<group>"; };
 		C284E513C473DDF325B7E96E90A3D045 /* Pods-GGWindowManager_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWindowManager_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		C2EFBD5F3AFC56072C71D10BB8D92188 /* Pods-GGWindowManager_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GGWindowManager_Tests.modulemap"; sourceTree = "<group>"; };
-		C7D08A3AE66A3956A3A746AAA7CCB835 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
-		C7E3B99FDBE613B33C4B87ABECB2F5C1 /* GGWindowDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowDefine.h; path = GGWindowManager/Classes/GGWindowDefine.h; sourceTree = "<group>"; };
-		CB488D7746CE3A79E9DCDCF54419642D /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
-		E847FDBC17A14D492D4464D2A02B6453 /* GGWindowManager.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GGWindowManager.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		ED511BDC74D28328A53D83B5E63BF09F /* GGWindowManager-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGWindowManager-umbrella.h"; sourceTree = "<group>"; };
-		F17BC00B6BAF4FAA9C8A2B474D744A3A /* UIWindow+GG.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIWindow+GG.m"; path = "GGWindowManager/Classes/UIWindow+GG.m"; sourceTree = "<group>"; };
-		F7659A63381D0077EF51FEF8B7218175 /* UIWindow+GG.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIWindow+GG.h"; path = "GGWindowManager/Classes/UIWindow+GG.h"; sourceTree = "<group>"; };
+		C63284F63EDE95089DE6A6ED85F1FE73 /* GGWindowManager-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGWindowManager-prefix.pch"; sourceTree = "<group>"; };
+		C7377ACAEB022275F2BFBDB99BC3F1F9 /* GGWindowManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowManager.h; path = GGWindowManager/Classes/GGWindowManager.h; sourceTree = "<group>"; };
+		D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		DC41D78C7E8B8B8518FB2CB6E3BD7F5E /* UIWindow+GG.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIWindow+GG.h"; path = "GGWindowManager/Classes/UIWindow+GG.h"; sourceTree = "<group>"; };
+		E7873211813A03DB5C9A12220EC46C4C /* GGWindowDefine.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowDefine.m; path = GGWindowManager/Classes/GGWindowDefine.m; sourceTree = "<group>"; };
+		E842D7F7996307C1513EAFE63127E400 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
 		FC57FC8B84ECBCBA9975614AD5E2C46B /* Pods-GGWindowManager_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GGWindowManager_Example"; path = Pods_GGWindowManager_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		FF40EC19C2652FA01CFC1035CB569E65 /* UIScene+GG.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIScene+GG.m"; path = "GGWindowManager/Classes/UIScene+GG.m"; sourceTree = "<group>"; };
-		FF9F7B4185C875E40CF87E94BB377F44 /* GGWindowLogHelper.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowLogHelper.m; path = GGWindowManager/Classes/GGWindowLogHelper.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -107,23 +113,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9657F63216157485D322821DF94EDADE /* Frameworks */ = {
+		C4A85EAFA4481D7881893C9860A67069 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F80C3B70E3FCC2C0843CA31548BA6A1B /* Foundation.framework in Frameworks */,
+				00CD0582C3AFC5C79BFDD058383F7893 /* Foundation.framework in Frameworks */,
+				63FBD7D97EA0836392AD8B63ECB14FE6 /* UIKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0733606A0A61AD03C524529B40D02AA3 /* Development Pods */ = {
+		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				ED4E52902159716E1BD48419676FB9C2 /* GGWindowManager */,
+				581D157A7B3B06F693AB3AA19A9AB32E /* iOS */,
 			);
-			name = "Development Pods";
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		3823F163ABA5B5047E713076C857D7A8 /* Pods-GGWindowManager_Tests */ = {
@@ -142,6 +149,15 @@
 			path = "Target Support Files/Pods-GGWindowManager_Tests";
 			sourceTree = "<group>";
 		};
+		581D157A7B3B06F693AB3AA19A9AB32E /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */,
+				D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		59F23D65BA05C9DC6C433EE594297D1E /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -152,27 +168,26 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		764DDE995DD8E2C04AA30897D11D8E21 /* Support Files */ = {
+		683BB055CFC1415698AF7E878376B804 /* GGWindowManager */ = {
 			isa = PBXGroup;
 			children = (
-				30C9B4E62B6F9D43AC87F169DA1597EE /* GGWindowManager.modulemap */,
-				7EB7FCD6E8495B10CA214A16662DE319 /* GGWindowManager-dummy.m */,
-				358E693BDEA081551798E93AF3183647 /* GGWindowManager-Info.plist */,
-				BEC710D6630D941E5393F1E82E96EF94 /* GGWindowManager-prefix.pch */,
-				ED511BDC74D28328A53D83B5E63BF09F /* GGWindowManager-umbrella.h */,
-				7E15A7471E0BB9830ACF47722ECB6250 /* GGWindowManager.debug.xcconfig */,
-				31A03B3AEAFA1CE24874866DB630A858 /* GGWindowManager.release.xcconfig */,
+				B3FAC38B4D9B9927205B03D830983CED /* GGWindowDefine.h */,
+				E7873211813A03DB5C9A12220EC46C4C /* GGWindowDefine.m */,
+				94F1FD305A4E99138B07529D64DDE705 /* GGWindowLogHelper.h */,
+				59D198FE37FE0CDF680BE477F35188F6 /* GGWindowLogHelper.m */,
+				C7377ACAEB022275F2BFBDB99BC3F1F9 /* GGWindowManager.h */,
+				BA0700ED6B9BFD13745254F035A426E2 /* GGWindowManager.m */,
+				1DDA2344500CD50101595DFD62E27580 /* GGWindowStub.h */,
+				2336C779692E1120C3A0C0F1F78D0953 /* GGWindowStub.m */,
+				A423C3448F193D0B191228D8CF103E92 /* UIScene+GG.h */,
+				200CAE46A892FA63F0B201BE00273F7A /* UIScene+GG.m */,
+				DC41D78C7E8B8B8518FB2CB6E3BD7F5E /* UIWindow+GG.h */,
+				B979CCB851CF11C577088D8AD97D92F0 /* UIWindow+GG.m */,
+				C5057E89A449A7A6CC05A2677BF6C1EE /* Pod */,
+				8895744A696F0B651B2850267AFA85E9 /* Support Files */,
 			);
-			name = "Support Files";
-			path = "Example/Pods/Target Support Files/GGWindowManager";
-			sourceTree = "<group>";
-		};
-		7AECBA61365544F357B06DE1C8710425 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */,
-			);
-			name = iOS;
+			name = GGWindowManager;
+			path = ../..;
 			sourceTree = "<group>";
 		};
 		7F4633F037B14A0822EAB8486CBBE5D4 /* Targets Support Files */ = {
@@ -182,6 +197,21 @@
 				3823F163ABA5B5047E713076C857D7A8 /* Pods-GGWindowManager_Tests */,
 			);
 			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		8895744A696F0B651B2850267AFA85E9 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				81B990009250F58D742B23CCD8B84A6F /* GGWindowManager.modulemap */,
+				0A7F208AEE108F1F067049160821ADC2 /* GGWindowManager-dummy.m */,
+				95B6DB6BAB9B9076767937D2D9FA9F5A /* GGWindowManager-Info.plist */,
+				C63284F63EDE95089DE6A6ED85F1FE73 /* GGWindowManager-prefix.pch */,
+				00CBA726E7E9A035E1C3555DF5B4617D /* GGWindowManager-umbrella.h */,
+				006D4755AD154FD7DD5BBD7AD313E661 /* GGWindowManager.debug.xcconfig */,
+				AB5DC903F7C553E2BF815A566BFEB741 /* GGWindowManager.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GGWindowManager";
 			sourceTree = "<group>";
 		};
 		9F29BA8A7759335BAD6AE4DBAF702608 /* Pods-GGWindowManager_Example */ = {
@@ -201,53 +231,33 @@
 			path = "Target Support Files/Pods-GGWindowManager_Example";
 			sourceTree = "<group>";
 		};
+		C5057E89A449A7A6CC05A2677BF6C1EE /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				17DEA4AD3F47C0C6EE1E289CDCAC1B73 /* GGWindowManager.podspec */,
+				59AB6801110B0EEB461E2BA0C3E058C4 /* LICENSE */,
+				E842D7F7996307C1513EAFE63127E400 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				0733606A0A61AD03C524529B40D02AA3 /* Development Pods */,
-				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				DAE1E46C6CC6454FFCDA7561C1466E28 /* Development Pods */,
+				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
 				59F23D65BA05C9DC6C433EE594297D1E /* Products */,
 				7F4633F037B14A0822EAB8486CBBE5D4 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+		DAE1E46C6CC6454FFCDA7561C1466E28 /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
-				7AECBA61365544F357B06DE1C8710425 /* iOS */,
+				683BB055CFC1415698AF7E878376B804 /* GGWindowManager */,
 			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		E24827C6484EE53610FDABE4B1061975 /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				E847FDBC17A14D492D4464D2A02B6453 /* GGWindowManager.podspec */,
-				C7D08A3AE66A3956A3A746AAA7CCB835 /* LICENSE */,
-				CB488D7746CE3A79E9DCDCF54419642D /* README.md */,
-			);
-			name = Pod;
-			sourceTree = "<group>";
-		};
-		ED4E52902159716E1BD48419676FB9C2 /* GGWindowManager */ = {
-			isa = PBXGroup;
-			children = (
-				C7E3B99FDBE613B33C4B87ABECB2F5C1 /* GGWindowDefine.h */,
-				4D842C297DA8DAB7A9707D8FF75FA887 /* GGWindowDefine.m */,
-				1DB09A985221D8BAC344F9F5AC39A319 /* GGWindowLogHelper.h */,
-				FF9F7B4185C875E40CF87E94BB377F44 /* GGWindowLogHelper.m */,
-				1AC551D7771D7AF186ABE8B8F6BD516D /* GGWindowManager.h */,
-				2FA025BFEA0536583975901C9A06D605 /* GGWindowManager.m */,
-				27A06666124D9B3F83FE46A6AF28A5C8 /* UIScene+GG.h */,
-				FF40EC19C2652FA01CFC1035CB569E65 /* UIScene+GG.m */,
-				F7659A63381D0077EF51FEF8B7218175 /* UIWindow+GG.h */,
-				F17BC00B6BAF4FAA9C8A2B474D744A3A /* UIWindow+GG.m */,
-				E24827C6484EE53610FDABE4B1061975 /* Pod */,
-				764DDE995DD8E2C04AA30897D11D8E21 /* Support Files */,
-			);
-			name = GGWindowManager;
-			path = ../..;
+			name = "Development Pods";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -269,16 +279,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		730660C0AC6E9753AD7BD1668DA55663 /* Headers */ = {
+		7694C19E11358038EAC85F071E7AC0FA /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7DC863F85E6810E09FF1EFDD34286637 /* GGWindowDefine.h in Headers */,
-				410A459184F3CCE8C76217B0AD4018DD /* GGWindowLogHelper.h in Headers */,
-				97F9C5370980E3C72ECF51218C99AA42 /* GGWindowManager.h in Headers */,
-				534AA72DABE1D9FE561ADBCBDBF47022 /* GGWindowManager-umbrella.h in Headers */,
-				78A00D74F02FC66076BC0BAE2659E99A /* UIScene+GG.h in Headers */,
-				77458805A4FA5D2BCCCDCD88C4CFE8E0 /* UIWindow+GG.h in Headers */,
+				32A869D8AA11ADEC8B406131A60F3FDF /* GGWindowDefine.h in Headers */,
+				8B0AC71B6B54269BB2F75BDD154101D3 /* GGWindowLogHelper.h in Headers */,
+				BA9B949632645D1C283624543DD6FD42 /* GGWindowManager.h in Headers */,
+				07FD00895627ED625031109C904F96B4 /* GGWindowManager-umbrella.h in Headers */,
+				62D413B84CDFF3CBFA3506529B1272B0 /* GGWindowStub.h in Headers */,
+				D2B6B54A3EFBE6A11781DEFDB6EE3F52 /* UIScene+GG.h in Headers */,
+				EF45C00DECCD943FDC521BB66CCD6751 /* UIWindow+GG.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -287,12 +298,12 @@
 /* Begin PBXNativeTarget section */
 		1B7E5D0A227A1231F89942D1156855A7 /* GGWindowManager */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D34851251200A291DDD69C5BD1842FCF /* Build configuration list for PBXNativeTarget "GGWindowManager" */;
+			buildConfigurationList = 038E9D62CA7C5E568B6531ABA34EDD13 /* Build configuration list for PBXNativeTarget "GGWindowManager" */;
 			buildPhases = (
-				730660C0AC6E9753AD7BD1668DA55663 /* Headers */,
-				3CB26B885B70CB267CB9D7D71E74170D /* Sources */,
-				9657F63216157485D322821DF94EDADE /* Frameworks */,
-				078789B350B554F967EA74D0566A9062 /* Resources */,
+				7694C19E11358038EAC85F071E7AC0FA /* Headers */,
+				25579A776580D0250184824AA4A6C3E5 /* Sources */,
+				C4A85EAFA4481D7881893C9860A67069 /* Frameworks */,
+				867F5D2892E0DD33D1D96F39A7C82074 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -315,7 +326,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				441D640191DF449E5C3FDFFC7DACAD04 /* PBXTargetDependency */,
+				913AF4985CC741C78EE750BDE20F39B4 /* PBXTargetDependency */,
 			);
 			name = "Pods-GGWindowManager_Tests";
 			productName = Pods_GGWindowManager_Tests;
@@ -334,7 +345,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				F10CBE74575EE20356AD1C886F394072 /* PBXTargetDependency */,
+				9FE9AB854EA01B808B64E2D46519E006 /* PBXTargetDependency */,
 			);
 			name = "Pods-GGWindowManager_Example";
 			productName = Pods_GGWindowManager_Example;
@@ -373,13 +384,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		078789B350B554F967EA74D0566A9062 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		26A659DA5A48B2600143993F7A74DE34 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -394,27 +398,35 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		867F5D2892E0DD33D1D96F39A7C82074 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		25579A776580D0250184824AA4A6C3E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				269BA40786C4E4271971D4CA3FA42963 /* GGWindowDefine.m in Sources */,
+				4E3518A20B7C1929D7A2222D6B6360E7 /* GGWindowLogHelper.m in Sources */,
+				231D84CFFE35C311E37C0713096C552F /* GGWindowManager.m in Sources */,
+				7D96F4B135B01C17F287328C6618BE98 /* GGWindowManager-dummy.m in Sources */,
+				3F5DD9F1EC5BEFFD4F4B8CD93C1761CE /* GGWindowStub.m in Sources */,
+				203206D6EFE753FC4FDC416D1D4FB3C7 /* UIScene+GG.m in Sources */,
+				CE4A8BDF3C4F3246AAEEA01C4D4A5988 /* UIWindow+GG.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		38545AE8B27B83CCD107B063F3E17ADD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				8E57551755B3A1BD66E1C23251463DCD /* Pods-GGWindowManager_Tests-dummy.m in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		3CB26B885B70CB267CB9D7D71E74170D /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				18D9450A3C64454B27B8504389791157 /* GGWindowDefine.m in Sources */,
-				CDCD485A6504DFC51F5A79B10F7E2386 /* GGWindowLogHelper.m in Sources */,
-				939492B583645BAC77D06119F4FA6279 /* GGWindowManager.m in Sources */,
-				2D37DB176A878DB60EAE634E4BD9485B /* GGWindowManager-dummy.m in Sources */,
-				F1C563FC00CEAA35DBAC9EB56DCEB761 /* UIScene+GG.m in Sources */,
-				F190EFED4F4CB48D73A2B967ED16FBBC /* UIWindow+GG.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -429,17 +441,17 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		441D640191DF449E5C3FDFFC7DACAD04 /* PBXTargetDependency */ = {
+		913AF4985CC741C78EE750BDE20F39B4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Pods-GGWindowManager_Example";
 			target = B828C013203FB3A9917C0C6CEA20E2BD /* Pods-GGWindowManager_Example */;
-			targetProxy = 329FDC9E3B9871AFE2D5F225ED709014 /* PBXContainerItemProxy */;
+			targetProxy = A078566674817ED6A0708BB166ECF32F /* PBXContainerItemProxy */;
 		};
-		F10CBE74575EE20356AD1C886F394072 /* PBXTargetDependency */ = {
+		9FE9AB854EA01B808B64E2D46519E006 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = GGWindowManager;
 			target = 1B7E5D0A227A1231F89942D1156855A7 /* GGWindowManager */;
-			targetProxy = EA3D0E7F88092836910E91C65D96D59E /* PBXContainerItemProxy */;
+			targetProxy = 3E040A67DD25B9B0039F2F2C699A6C4D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -480,9 +492,9 @@
 			};
 			name = Debug;
 		};
-		543F5A22EFDB37ED264A5AF768FB8397 /* Debug */ = {
+		1F080F498A9201351E97E9368C3229E8 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7E15A7471E0BB9830ACF47722ECB6250 /* GGWindowManager.debug.xcconfig */;
+			baseConfigurationReference = 006D4755AD154FD7DD5BBD7AD313E661 /* GGWindowManager.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -546,43 +558,6 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		8582C0233C418A9E0795F11A1FB5A884 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 31A03B3AEAFA1CE24874866DB630A858 /* GGWindowManager.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GGWindowManager/GGWindowManager-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GGWindowManager/GGWindowManager-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GGWindowManager/GGWindowManager.modulemap";
-				PRODUCT_MODULE_NAME = GGWindowManager;
-				PRODUCT_NAME = GGWindowManager;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -755,6 +730,43 @@
 			};
 			name = Release;
 		};
+		A6E36BC16153843D3C1CBD0FA840C013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AB5DC903F7C553E2BF815A566BFEB741 /* GGWindowManager.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GGWindowManager/GGWindowManager-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GGWindowManager/GGWindowManager-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GGWindowManager/GGWindowManager.modulemap";
+				PRODUCT_MODULE_NAME = GGWindowManager;
+				PRODUCT_NAME = GGWindowManager;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 		BA1EFEBCDB693843F5CEB47B03F6D4BF /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = C075DDAD4626B1648C2628753AFECC96 /* Pods-GGWindowManager_Tests.debug.xcconfig */;
@@ -794,6 +806,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		038E9D62CA7C5E568B6531ABA34EDD13 /* Build configuration list for PBXNativeTarget "GGWindowManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F080F498A9201351E97E9368C3229E8 /* Debug */,
+				A6E36BC16153843D3C1CBD0FA840C013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -817,15 +838,6 @@
 			buildConfigurations = (
 				0A30ACEC6C829E4E6BD58AC1BA9946D7 /* Debug */,
 				7F554F26575BB844010895904095BC71 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D34851251200A291DDD69C5BD1842FCF /* Build configuration list for PBXNativeTarget "GGWindowManager" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				543F5A22EFDB37ED264A5AF768FB8397 /* Debug */,
-				8582C0233C418A9E0795F11A1FB5A884 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
