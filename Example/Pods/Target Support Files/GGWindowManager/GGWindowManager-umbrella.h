@@ -13,7 +13,6 @@
 #import "GGWindowDefine.h"
 #import "GGWindowLogHelper.h"
 #import "GGWindowManager.h"
-#import "GGWindowManagerStub.h"
 #import "UIScene+GG.h"
 #import "UIWindow+GG.h"
 

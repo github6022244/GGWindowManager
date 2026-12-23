@@ -44,6 +44,21 @@
 + (void)start {
     GGWindowLog(@"[GGWindowManager] start 被调用，提前初始化并注册 Scene 通知");
     [GGWindowManager sharedInstance];
+#ifdef SWIFT_PACKAGE
+    [self linkAnchor];
+#endif
+}
+
++ (void)linkAnchor {
+    // 全部分类方法集中在这里调用
+    id w = [UIWindow getKeyWindow];
+    id scene = [UIScene gg_firstForegroundActiveWindowScene];
+    (void)w;
+    (void)scene;
+    
+    // 其他分类依次补充
+    // [UIViewController xxx];
+    // [UIView xxx];
 }
 
 #pragma mark - 通知注册
