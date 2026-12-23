@@ -11,13 +11,8 @@
 #import "GGWindowDefine.h"
 #import "GGWindowLogHelper.h"
 #import "UIScene+GG.h"
-#import "GGWindowStub.h"
 
 @implementation UIWindow (GG)
-
-+ (void)load {
-    [GGWindowStub activate];
-}
 
 #pragma mark - Public Methods
 

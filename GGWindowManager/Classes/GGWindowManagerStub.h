@@ -1,5 +1,5 @@
 //
-//  GGWindowStub.h
+//  GGWindowManagerStub.h
 //  GGWindowManager
 //
 //  Created by GG on 2026/12/22.
@@ -9,7 +9,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface GGWindowStub : NSObject
+@interface GGWindowManagerStub : NSObject
 
 + (void)activate;
 

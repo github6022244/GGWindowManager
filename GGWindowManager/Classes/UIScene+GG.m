@@ -8,13 +8,8 @@
 #import "UIScene+GG.h"
 #import "GGWindowDefine.h"
 #import "GGWindowLogHelper.h"
-#import "GGWindowStub.h"
 
 @implementation UIScene (GG)
-
-+ (void)load {
-    [GGWindowStub activate];
-}
 
 - (BOOL)gg_isForegroundActive {
     return self.activationState == UISceneActivationStateForegroundActive;
