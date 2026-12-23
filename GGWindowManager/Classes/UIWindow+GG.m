@@ -14,6 +14,10 @@
 
 @implementation UIWindow (GG)
 
++ (void)load {
+    
+}
+
 #pragma mark - Public Methods
 
 + (UIWindow *)getKeyWindow {

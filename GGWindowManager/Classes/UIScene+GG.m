@@ -11,6 +11,10 @@
 
 @implementation UIScene (GG)
 
++ (void)load {
+    
+}
+
 - (BOOL)gg_isForegroundActive {
     return self.activationState == UISceneActivationStateForegroundActive;
 }
