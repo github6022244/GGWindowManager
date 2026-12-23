@@ -13,9 +13,7 @@
 		231D84CFFE35C311E37C0713096C552F /* GGWindowManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BA0700ED6B9BFD13745254F035A426E2 /* GGWindowManager.m */; };
 		269BA40786C4E4271971D4CA3FA42963 /* GGWindowDefine.m in Sources */ = {isa = PBXBuildFile; fileRef = E7873211813A03DB5C9A12220EC46C4C /* GGWindowDefine.m */; };
 		32A869D8AA11ADEC8B406131A60F3FDF /* GGWindowDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = B3FAC38B4D9B9927205B03D830983CED /* GGWindowDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3F5DD9F1EC5BEFFD4F4B8CD93C1761CE /* GGWindowManagerStub.m in Sources */ = {isa = PBXBuildFile; fileRef = 2336C779692E1120C3A0C0F1F78D0953 /* GGWindowManagerStub.m */; };
 		4E3518A20B7C1929D7A2222D6B6360E7 /* GGWindowLogHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = 59D198FE37FE0CDF680BE477F35188F6 /* GGWindowLogHelper.m */; };
-		62D413B84CDFF3CBFA3506529B1272B0 /* GGWindowManagerStub.h in Headers */ = {isa = PBXBuildFile; fileRef = 1DDA2344500CD50101595DFD62E27580 /* GGWindowManagerStub.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		63FBD7D97EA0836392AD8B63ECB14FE6 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */; };
 		7D96F4B135B01C17F287328C6618BE98 /* GGWindowManager-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A7F208AEE108F1F067049160821ADC2 /* GGWindowManager-dummy.m */; };
 		8B0AC71B6B54269BB2F75BDD154101D3 /* GGWindowLogHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = 94F1FD305A4E99138B07529D64DDE705 /* GGWindowLogHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -57,9 +55,7 @@
 		14FADE197B233FFD4B0209E325D65D86 /* Pods-GGWindowManager_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWindowManager_Example.release.xcconfig"; sourceTree = "<group>"; };
 		17DEA4AD3F47C0C6EE1E289CDCAC1B73 /* GGWindowManager.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = GGWindowManager.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		1A332A3B7E7584CB104BC5B3876B329B /* Pods-GGWindowManager_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWindowManager_Tests-Info.plist"; sourceTree = "<group>"; };
-		1DDA2344500CD50101595DFD62E27580 /* GGWindowManagerStub.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGWindowManagerStub.h; path = GGWindowManager/Classes/GGWindowManagerStub.h; sourceTree = "<group>"; };
 		200CAE46A892FA63F0B201BE00273F7A /* UIScene+GG.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIScene+GG.m"; path = "GGWindowManager/Classes/UIScene+GG.m"; sourceTree = "<group>"; };
-		2336C779692E1120C3A0C0F1F78D0953 /* GGWindowManagerStub.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGWindowManagerStub.m; path = GGWindowManager/Classes/GGWindowManagerStub.m; sourceTree = "<group>"; };
 		3797259A3975DDF657962B98BAE6843C /* Pods-GGWindowManager_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GGWindowManager_Tests-umbrella.h"; sourceTree = "<group>"; };
 		4CEBFA248DC287DF8F43A0AD97035551 /* Pods_GGWindowManager_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GGWindowManager_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		52C84D05635DC42A0EBBE70C0F43CBA8 /* Pods-GGWindowManager_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWindowManager_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
@@ -177,8 +173,6 @@
 				59D198FE37FE0CDF680BE477F35188F6 /* GGWindowLogHelper.m */,
 				C7377ACAEB022275F2BFBDB99BC3F1F9 /* GGWindowManager.h */,
 				BA0700ED6B9BFD13745254F035A426E2 /* GGWindowManager.m */,
-				1DDA2344500CD50101595DFD62E27580 /* GGWindowManagerStub.h */,
-				2336C779692E1120C3A0C0F1F78D0953 /* GGWindowManagerStub.m */,
 				A423C3448F193D0B191228D8CF103E92 /* UIScene+GG.h */,
 				200CAE46A892FA63F0B201BE00273F7A /* UIScene+GG.m */,
 				DC41D78C7E8B8B8518FB2CB6E3BD7F5E /* UIWindow+GG.h */,
@@ -287,7 +281,6 @@
 				8B0AC71B6B54269BB2F75BDD154101D3 /* GGWindowLogHelper.h in Headers */,
 				BA9B949632645D1C283624543DD6FD42 /* GGWindowManager.h in Headers */,
 				07FD00895627ED625031109C904F96B4 /* GGWindowManager-umbrella.h in Headers */,
-				62D413B84CDFF3CBFA3506529B1272B0 /* GGWindowManagerStub.h in Headers */,
 				D2B6B54A3EFBE6A11781DEFDB6EE3F52 /* UIScene+GG.h in Headers */,
 				EF45C00DECCD943FDC521BB66CCD6751 /* UIWindow+GG.h in Headers */,
 			);
@@ -414,7 +407,6 @@
 				4E3518A20B7C1929D7A2222D6B6360E7 /* GGWindowLogHelper.m in Sources */,
 				231D84CFFE35C311E37C0713096C552F /* GGWindowManager.m in Sources */,
 				7D96F4B135B01C17F287328C6618BE98 /* GGWindowManager-dummy.m in Sources */,
-				3F5DD9F1EC5BEFFD4F4B8CD93C1761CE /* GGWindowManagerStub.m in Sources */,
 				203206D6EFE753FC4FDC416D1D4FB3C7 /* UIScene+GG.m in Sources */,
 				CE4A8BDF3C4F3246AAEEA01C4D4A5988 /* UIWindow+GG.m in Sources */,
 			);

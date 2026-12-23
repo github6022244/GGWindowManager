@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'GGWindowManager'
-  s.version          = '0.1.5'
+  s.version          = '0.1.6'
   s.summary          = 'iOS Window 处理器'
 
 # This description is used to generate tags and improve search results.
