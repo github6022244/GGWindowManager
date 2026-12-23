@@ -1,6 +1,6 @@
 {
   "name": "GGWindowManager",
-  "version": "0.1.4",
+  "version": "0.1.6",
   "summary": "iOS Window 处理器",
   "description": "iOS Window 处理器",
   "homepage": "https://github.com/github6022244/GGWindowManager.git",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/github6022244/GGWindowManager.git",
-    "tag": "0.1.4"
+    "tag": "0.1.6"
   },
   "platforms": {
     "ios": "15.0"

@@ -1,5 +1,5 @@
 PODS:
-  - GGWindowManager (0.1.4)
+  - GGWindowManager (0.1.6)
 
 DEPENDENCIES:
   - GGWindowManager (from `../`)
@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGWindowManager: 908fa702bc30c3421b5b4def12d6e80c8416fc13
+  GGWindowManager: 9e2b439741096c47b3a1ccc9cac722d0eab365de
 
 PODFILE CHECKSUM: 93f033270ebb7a40665238d4af7b68e38626ee62
 
