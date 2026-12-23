@@ -8,16 +8,6 @@
 #import "GGWindowManager.h"
 #import "GGWindowDefine.h"
 #import "GGWindowLogHelper.h"
-#import "UIScene+GG.h"
-#import "UIWindow+GG.h"
-
-// 顶层静态锚点，编译期就留下符号引用，ld可以直接扫描到
-static void __attribute__((used)) __ggwm_link_anchor(void) {
-    id w = [UIWindow getKeyWindow];
-    id scene = [UIScene gg_firstForegroundActiveWindowScene];
-    (void)w;
-    (void)scene;
-}
 
 @interface GGWindowManager ()
 

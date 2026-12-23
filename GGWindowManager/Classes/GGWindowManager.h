@@ -7,6 +7,9 @@
 
 #import <UIKit/UIKit.h>
 
+#import "UIScene+GG.h"
+#import "UIWindow+GG.h"
+
 NS_ASSUME_NONNULL_BEGIN
 
 @interface GGWindowManager : NSObject
