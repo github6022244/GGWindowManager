@@ -8,6 +8,8 @@
 #import "GGWindowManager.h"
 #import "GGWindowDefine.h"
 #import "GGWindowLogHelper.h"
+#import "UIScene+GG.h"
+#import "UIWindow+GG.h"
 
 @interface GGWindowManager ()
 
