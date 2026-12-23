@@ -12,7 +12,7 @@
 
 @implementation GGWindowManagerStub
 
-- (void)test {
++ (void)load {
     [UIScene gg_firstForegroundActiveWindowScene];
     
     [UIWindow getKeyWindow];
