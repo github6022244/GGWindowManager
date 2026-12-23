@@ -11,6 +11,14 @@
 #import "UIScene+GG.h"
 #import "UIWindow+GG.h"
 
+// 顶层静态锚点，编译期就留下符号引用，ld可以直接扫描到
+static void __attribute__((used)) __ggwm_link_anchor(void) {
+    id w = [UIWindow getKeyWindow];
+    id scene = [UIScene gg_firstForegroundActiveWindowScene];
+    (void)w;
+    (void)scene;
+}
+
 @interface GGWindowManager ()
 
 /// 当前活跃的 Scene
@@ -44,21 +52,6 @@
 + (void)start {
     GGWindowLog(@"[GGWindowManager] start 被调用，提前初始化并注册 Scene 通知");
     [GGWindowManager sharedInstance];
-#ifdef SWIFT_PACKAGE
-    [self linkAnchor];
-#endif
-}
-
-+ (void)linkAnchor {
-    // 全部分类方法集中在这里调用
-    id w = [UIWindow getKeyWindow];
-    id scene = [UIScene gg_firstForegroundActiveWindowScene];
-    (void)w;
-    (void)scene;
-    
-    // 其他分类依次补充
-    // [UIViewController xxx];
-    // [UIView xxx];
 }
 
 #pragma mark - 通知注册
